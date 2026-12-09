@@ -31,8 +31,8 @@
 class Mcc < Formula
   desc "Manage multiple Claude Code profiles (accounts) from one CLI"
   homepage "https://github.com/luongnv89/mcc"
-  url "https://github.com/luongnv89/mcc/archive/refs/tags/v0.17.0.tar.gz"
-  sha256 "17bc9fe98acf50752fdc6634e8cae10878ea06f12e864f6c76e401775ef7bcf3"
+  url "https://github.com/luongnv89/mcc/archive/refs/tags/v0.18.0.tar.gz"
+  sha256 "325357c19cb3c16e8cad1415d881bef8e29153b92d164a9485b19b2241cf61eb"
   license "Apache-2.0"
   head "https://github.com/luongnv89/mcc.git", branch: "main"
 
